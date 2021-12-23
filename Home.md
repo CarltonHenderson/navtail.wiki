@@ -1,4 +1,4 @@
-## Next Actions per Person
+## Next Actions
 
 ### Nick
 
