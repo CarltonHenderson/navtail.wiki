@@ -40,7 +40,7 @@
 
 ## Open Questions
 
-- What Caps and Resistors should we put on the buttons to debounce [a guide](https://hackaday.com/2015/12/09/embed-with-elliot-debounce-your-noisy-buttons-part-i/)
+- What Caps and Resistors should we put on the buttons to debounce [see guide](https://hackaday.com/2015/12/09/embed-with-elliot-debounce-your-noisy-buttons-part-i/)
 
 ## Answered Questions
 
